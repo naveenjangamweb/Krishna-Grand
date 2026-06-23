@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "qvnOyt7X-CqAN0AnEpVly"
+uri = "file://artifacts/sri-krishna-grand/public/hero-ambiance.png"
+type = "image"
+title = "Restaurant ambiance interior"
+
+[[generated]]
+id = "aD7ii1xRcRxRok0fudz69"
+uri = "file://artifacts/sri-krishna-grand/public/thali.png"
+type = "image"
+title = "Authentic South Indian Thali"
+
+[[generated]]
+id = "lk5q8s88udhMZ_P1SpB2J"
+uri = "file://artifacts/sri-krishna-grand/public/biryani.png"
+type = "image"
+title = "Hyderabadi Biryani"
+
+[[generated]]
+id = "uPF_ufJeOF-8D8RlCSV5w"
+uri = "file://artifacts/sri-krishna-grand/public/dosa.png"
+type = "image"
+title = "Crispy Masala Dosa"
+
+[[generated]]
+id = "tVDGKQFoM73hfeznYySIz"
+uri = "file://artifacts/sri-krishna-grand/public/paneer.png"
+type = "image"
+title = "Paneer Tikka"
+
+[[generated]]
+id = "3gupS3cix6qWQIdU6An12"
+uri = "file://artifacts/sri-krishna-grand/public/dessert.png"
+type = "image"
+title = "Gulab Jamun Dessert"
+
+[[generated]]
+id = "3M2JXA0PcIXQFx8Y4zlAM"
+uri = "file://artifacts/sri-krishna-grand/public/exterior.png"
+type = "image"
+title = "Restaurant exterior entrance"
+
+[[generated]]
+id = "2-65df0JLEyGq2eYgpURy"
+uri = "file://artifacts/sri-krishna-grand/public/curry.png"
+type = "image"
+title = "Butter Chicken Curry"
+
+[[generated]]
+id = "O148tir4ANbWyGxwfeuAQ"
+uri = "file://artifacts/sri-krishna-grand/public/naan.png"
+type = "image"
+title = "Garlic Naan"
+
+[[generated]]
+id = "AK39LYfhmzCv3jLcjrws3"
+uri = "file://artifacts/sri-krishna-grand/public/idli.png"
+type = "image"
+title = "Soft Idli Sambar"
